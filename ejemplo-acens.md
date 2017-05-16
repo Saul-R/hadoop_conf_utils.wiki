@@ -72,7 +72,7 @@ Debería quedar algo así:
 | Kibana (via Proxy + authorization)  |   [http://frontend:5601](http://frontend:5601)  | [issues_acens #15](http://dev.synergicpartners.com/srodriguez/issues_acens/issues/15) | 
 | Kibana (no authorization)    |  [http://nosql1:5601](http://nosql1:5601) | [issues_acens #15](http://dev.synergicpartners.com/srodriguez/issues_acens/issues/15) | 
 | Jenkins| [http://frontend:8080](http://frontend:8080)|
-| YARN | [http://cdh-master2:8088](cdh-master2:8088)  | 
+| YARN | [http://cdh-master2:8088](http://cdh-master2:8088)  | 
 
 
 
