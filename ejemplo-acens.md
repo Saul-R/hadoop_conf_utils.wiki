@@ -65,9 +65,9 @@ Debería quedar algo así:
 ### Lista de Servicios Web con URLs
 | Servicio  | URL  | Notas
 |---|---| --- |
-|  HUE     | [http://cdh-master3:8888](cdh-master3:8888)  |
-|  Cloudera Manager     | [http://cdh-master3:7180](cdh-master3:7180)  |
-|  StaticData (Nginx)     | [http://frontend:81](frontend:81)  | Document_Root: /mnt/data1/nginx/data/ | 
+|  HUE     | [http://cdh-master3:8888](http://cdh-master3:8888)  |
+|  Cloudera Manager     | [http://cdh-master3:7180](http://cdh-master3:7180)  |
+|  StaticData (Nginx)     | [http://frontend:81](http://frontend:81)  | Document_Root: /mnt/data1/nginx/data/ | 
 |  JupyterHub  |  [https://frontend:8000](https://frontend:8000) |
 | Kibana (via Proxy + authorization)  |   [http://frontend:5601](http://frontend:5601)  | [issues_acens #15](http://dev.synergicpartners.com/srodriguez/issues_acens/issues/15) | 
 | Kibana (no authorization)    |  [http://nosql1:5601](http://nosql1:5601) | [issues_acens #15](http://dev.synergicpartners.com/srodriguez/issues_acens/issues/15) | 
